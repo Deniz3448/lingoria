@@ -8,6 +8,7 @@
 [![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20Edge-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com)
 [![StoreKit 2](https://img.shields.io/badge/StoreKit-2-1D9BF0?logo=apple&logoColor=white)](https://developer.apple.com/storekit/)
 
+📱 **App Store:** [Lingoria: Speak English](https://apps.apple.com/app/id6769572261)
 🌐 **Website:** [deniz3448.github.io/lingoria](https://deniz3448.github.io/lingoria)
 🎮 **Try the demo:** [deniz3448.github.io/lingoria/demo](https://deniz3448.github.io/lingoria/demo)
 📬 **Contact:** lingoria.tr@gmail.com
@@ -36,7 +37,7 @@ Lingoria is a four-tab iOS app that takes a Turkish speaker from absolute beginn
 | Payments | StoreKit 2 + Apple Server Notifications v2 (webhook → Edge Function → DB) |
 | AI tutor | LLM-powered conversation flow with structured prompts |
 | Books TTS | ElevenLabs streaming voice |
-| Distribution | TestFlight (currently), App Store submission in progress |
+| Distribution | Live on the App Store |
 | Site | Static HTML / CSS, deployed on GitHub Pages |
 
 ## Architecture at a glance
@@ -65,9 +66,9 @@ The iOS app source code is currently private.
 
 ## Status
 
-- ✅ App built, tested and live on TestFlight
+- ✅ Live on the App Store (current version 1.1.8), launched June 2026
+- ✅ Production backend: 38 versioned SQL migrations, Row-Level Security, six Edge Functions
 - ✅ Marketing site, legal docs and support page published
-- ⏳ App Store submission in progress
 - ⏳ More books and B2/C1 content in the pipeline
 
 ## License
